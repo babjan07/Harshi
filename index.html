@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A Letter Never Sent</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Georgia, serif;
+        min-height: 100vh;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+          url("https://images.unsplash.com/photo-1506744038136-46273834b3fb");
+        background-size: cover;
+        background-position: center;
+        overflow: hidden;
+      }
+
+      /* Greeting Screen */
+
+      .cover {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        color: white;
+        padding: 20px;
+      }
+
+      .cover h1 {
+        font-size: 4rem;
+        letter-spacing: 4px;
+        margin-bottom: 20px;
+        text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+      }
+
+      .cover p {
+        font-size: 1.2rem;
+        margin-bottom: 35px;
+      }
+
+      .open-btn {
+        padding: 15px 40px;
+        border: 1px solid white;
+        border-radius: 50px;
+        background: transparent;
+        color: white;
+        font-size: 18px;
+        cursor: pointer;
+        transition: 0.4s;
+      }
+
+      .open-btn:hover {
+        background: white;
+        color: black;
+      }
+
+      /* Letter Section */
+
+      .letter {
+        display: none;
+        max-width: 900px;
+        margin: 50px auto;
+        background: rgba(255, 255, 255, 0.93);
+        padding: 60px;
+        border-radius: 20px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        animation: fadeIn 1.5s ease;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .title {
+        text-align: center;
+        color: #b91c1c;
+        font-size: 3rem;
+        margin-bottom: 40px;
+      }
+
+      .content p {
+        font-size: 20px;
+        line-height: 2;
+        color: #333;
+        margin-bottom: 20px;
+      }
+
+      .quote {
+        margin: 40px 0;
+        text-align: center;
+        font-size: 28px;
+        font-style: italic;
+        color: #7c2d12;
+        border-left: 4px solid #b91c1c;
+        border-right: 4px solid #b91c1c;
+        padding: 20px;
+      }
+
+      .final {
+        text-align: center;
+        margin-top: 50px;
+        font-size: 32px;
+        color: #be123c;
+        font-weight: bold;
+      }
+
+      .signature {
+        margin-top: 40px;
+        text-align: right;
+        font-style: italic;
+        color: #555;
+      }
+
+      @media (max-width: 768px) {
+        .cover h1 {
+          font-size: 2.5rem;
+        }
+
+        .letter {
+          margin: 20px;
+          padding: 30px;
+        }
+
+        .title {
+          font-size: 2rem;
+        }
+
+        .content p {
+          font-size: 18px;
+        }
+
+        .quote {
+          font-size: 22px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Greeting Page -->
+
+    <section class="cover" id="cover">
+      <h1>✉ A Letter Never Sent</h1>
+
+      <p>Some memories don't knock before returning...</p>
+
+      <button class="open-btn" onclick="openLetter()">Open Letter</button>
+    </section>
+
+    <!-- Letter -->
+
+    <section class="letter" id="letter">
+      <h2 class="title">🎂 Happy Birthday Harshi 🎂</h2>
+
+      <div class="content">
+  <p>
+    Some people enter our lives slowly. Some enter unexpectedly.
+    And then there are people who become important without us even realizing when it happened.
+  </p>
+
+  <p>
+    We were schoolmates for years, but somehow, we barely talked back then.
+    Funny how life works.
+  </p>
+
+  <p>
+    School ended. Life moved forward. And somehow, that's when our story
+    actually began.
+  </p>
+
+  <p>
+    The girl who was once just my schoolmate slowly became someone I could
+    talk to about almost anything.
+  </p>
+
+  <div class="quote">
+    "We were classmates before we became friends, but somehow we became
+    best friends after school."
+  </div>
+
+  <p>
+    It's strange to think that someone I hardly spoke to during those school
+    days would eventually become such an important part of my life.
+  </p>
+
+  <p>
+    Years can change people. Places can change. Life can take us in completely
+    different directions.
+  </p>
+
+  <p>
+    But somehow, our friendship became one of those unexpected things that
+    life got right.
+  </p>
+
+  <div class="quote">
+    "Sometimes the best friendships are the ones we never saw coming."
+  </div>
+
+  <p>
+    From random conversations to endless laughs, from sharing little things
+    to being there for each other, every moment has become a memory I truly
+    value.
+  </p>
+
+  <p>
+    Maybe we didn't make many memories together in school.
+    But after school, we somehow made up for all those years.
+  </p>
+
+  <p>
+    And honestly, I wouldn't want our story to be any other way.
+  </p>
+
+  <div class="quote">
+    "You were once just a face in my classroom. Now you're one of the
+    people I never want to lose from my life."
+  </div>
+
+  <p>
+    On your birthday, I just want to wish you all the happiness you deserve.
+    May your life be filled with beautiful moments, genuine smiles, and
+    people who always appreciate the amazing person you are.
+  </p>
+
+  <p>
+    I hope you achieve everything you've dreamed of and that every new year
+    of your life brings you closer to the person you want to become.
+  </p>
+
+  <p>
+    And no matter where life takes us, I hope we always remain the same
+    crazy besties who can talk about anything and everything.
+  </p>
+
+  <div class="quote">
+    "Some friendships begin after the school bell stops ringing.
+    Ours became one of my favorite chapters after it did."
+  </div>
+
+  <p>
+    Happy Birthday, Bestie! 🎂❤️
+  </p>
+
+  <p>
+    I'm genuinely lucky that life gave me the chance to know you beyond
+    those school days.
+  </p>
+
+  <p>
+    Stay happy. Stay strong. Keep smiling.
+    And never forget that you have a bestie who is always grateful that
+    our paths crossed. ✨
+  </p>
+</div>
+
+        <div class="final">Happy Birthday ❤️</div>
+
+        <div class="signature">
+          — From someone who never needed a reminder to remember this day.
+          <br /><br />
+          <strong>Babjan</strong>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      function openLetter() {
+        document.getElementById("cover").style.display = "none";
+
+        document.getElementById("letter").style.display = "block";
+
+        document.body.style.overflowY = "auto";
+
+        window.scrollTo(0, 0);
+      }
+    </script>
+  </body>
+</html>
